@@ -1,5 +1,3 @@
-好的，以下是更详细的 JOSM（Java OpenStreetMap Editor）编辑教程，分步说明如何从安装到进行高级编辑。
-
 ## 一、安装与初始设置
 
 ### 1.1 下载与安装 JOSM
