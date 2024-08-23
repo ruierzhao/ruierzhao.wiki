@@ -11,27 +11,33 @@
    - MacOS：打开 `.dmg` 文件，将 JOSM 拖动到 `Applications` 文件夹。
    - Linux：确保安装了 Java 运行环境，直接通过命令 `java -jar josm-latest.jar` 运行 JOSM。
 
-3. **启动 JOSM**：
+3. **配置系统代理（下载osm在线地图）**：
+   - 打开`JOSM_install_Path\app`下的`JOSM.cfg`文件，添加在[java-option]下添加```java-options=-Djava.net.useSystemProxies=true```。
+
+4. **启动 JOSM**：
    - 安装完成后，启动 JOSM。第一次启动时，JOSM 会提示进行一些基本配置。
    - [GOSM操作官方文档](https://learnosm.org/zh_CN/josm/)
 
 ### 1.2 基本配置
 
-1. **设置语言**：
+
+2. **设置语言**：
    - 在主菜单中选择 `Edit` -> `Preferences` (快捷键 `F12`)。
    - 在 `Interface` 选项卡中，选择 `Language` 并设置为你希望使用的语言（例如，简体中文）。
    - 重新启动 JOSM 使语言更改生效。
 
-2. **配置影像图层**：
+3. **配置影像图层**：
    - 在 `Imagery` 选项卡中，你可以选择并添加常用的影像图层（如 Bing、Mapbox、ESRI World Imagery 等）。
    - 点击 `Add` 按钮添加这些图层，这些图层可以用作编辑时的背景参考。
 
-3. **安装插件**：
+4. **安装插件**：
    - 在 `Plugins` 选项卡中，可以通过勾选插件名称来安装一些有用的插件。例如：
      - `utilsplugin2`：提供许多额外的实用工具。
      - `building_tools`：方便建筑物轮廓绘制。
      - `measurement`：测量工具，用于精确测量距离和角度。
    - 安装插件后，需要重新启动 JOSM 使插件生效。
+
+
 
 ### 1.3 了解界面
 
