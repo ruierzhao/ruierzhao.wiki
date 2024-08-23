@@ -13,6 +13,7 @@
 
 3. **启动 JOSM**：
    - 安装完成后，启动 JOSM。第一次启动时，JOSM 会提示进行一些基本配置。
+   - [GOSM操作官方文档](https://learnosm.org/zh_CN/josm/)
 
 ### 1.2 基本配置
 
