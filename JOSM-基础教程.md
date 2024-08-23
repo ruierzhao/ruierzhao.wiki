@@ -13,6 +13,7 @@
 
 3. **配置系统代理（下载osm在线地图）**：
    - 打开`JOSM_install_Path\app`下的`JOSM.cfg`文件，添加在[java-option]下添加```java-options=-Djava.net.useSystemProxies=true```。
+   - ![josm Sysproxy](https://github.com/ruierzhao/ruierzhao/blob/master/wiki/josm-sysproxy.png)
 
 4. **启动 JOSM**：
    - 安装完成后，启动 JOSM。第一次启动时，JOSM 会提示进行一些基本配置。
