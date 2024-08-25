@@ -235,4 +235,4 @@
   ```
 - 2. 对于数据量比较大的情况手动改有点太麻烦了，就可以使用`JOSM`软件批量操作，具体看[这里](https://github.com/ruierzhao/ruierzhao/wiki/JOSM-%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B)如下图操作：
      ![patch-add-label](https://github.com/ruierzhao/ruierzhao/blob/master/wiki/josm-add_label.png)
-- 改完的数据就可以在`graphhopper`中进行离线导航了。
+- 3. 改完的数据就可以在`graphhopper`中进行离线导航了。需要转为`pbf`格式的数据也可以使用`JOSM`导出，也可以使用[`osmosis`工具](https://wiki.openstreetmap.org/wiki/Osmosis#Latest_stable_version)进行转换。
