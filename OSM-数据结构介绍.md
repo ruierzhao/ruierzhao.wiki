@@ -1,4 +1,4 @@
-# OSM 数据结构介绍
+# OSM 数据结构介绍(如何在`graphhopper`中使用自己的适量数据自定义导航)
 
 ## osm 数据的标签
 
@@ -214,6 +214,14 @@
   ogr2osm input.geojson -o output.osm
   ```
 - 3. 使用 qgis 附带的`ogr2ogr`工具，具体看[这里](https://github.com/ruierzhao/ruierzhao/wiki/ogr2ogr-%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B)。示例：
+  ```sh
+  ogr2ogr \
+    -of "OSM" \ # 输出格式
+    -if "ESRI Shapefile" \# 输入格式
+    output.osm \ # 输出文件
+    input.shp  # 输入文件
+  ```
+- 4. 使用 qgis 附带的[`ogr2ogr`工具](https://gdal.org/en/latest/drivers/vector/osm.html)，具体看[这里](https://github.com/ruierzhao/ruierzhao/wiki/ogr2ogr-%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B)。示例：
   ```sh
   ogr2ogr \
     -of "OSM" \ # 输出格式
