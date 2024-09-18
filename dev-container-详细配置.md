@@ -2,7 +2,7 @@
 
 ```json
 {
-    "name": "My Development Container",            // 容器名称
+    "name": "test-Container",            // 容器名称
     "image": "my-existing-image:latest",           // 使用的已有 Docker 镜像
     "workspaceFolder": "/workspace",                // 容器中挂载的工作目录
     "remoteUser": "vscode",                         // 容器中的用户
@@ -12,12 +12,9 @@
     },
     "extensions": [                                 // 自动安装的 VS Code 扩展
         "ms-python.python",
-        "ms-vscode.cpptools",
-        "davidanson.vscode-markdownlint"
     ],
     "forwardPorts": [                               // 转发端口
-        8080,
-        5000
+
     ],
     "mounts": [                                     // 容器内挂载的额外卷
         "source=${localWorkspaceFolder}/data,target=/workspace/data,type=bind"
